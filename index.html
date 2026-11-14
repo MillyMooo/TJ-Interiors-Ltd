@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>TJ Interiors Ltd | Curtains, blinds, shutters &amp; flooring in Chichester</title>
-<meta name="description" content="Family-run interiors in Chichester for 25+ years: bespoke curtains, blinds, shutters, flooring and wallpaper, made to measure and fitted by our own team.">
+<meta name="description" content="Family-run interiors showroom in Chichester, serving Bognor Regis and West Sussex for 30+ years: made to measure curtains, blinds, shutters and flooring, fitted by our own team.">
 <meta property="og:title" content="TJ Interiors Ltd | Curtains, blinds, shutters &amp; flooring in Chichester">
-<meta property="og:description" content="Family-run interiors in Chichester for 25+ years: bespoke curtains, blinds, shutters, flooring and wallpaper, made to measure and fitted by our own team.">
+<meta property="og:description" content="Family-run interiors showroom in Chichester, serving Bognor Regis and West Sussex for 30+ years: made to measure curtains, blinds, shutters and flooring, fitted by our own team.">
 <meta name="theme-color" content="#545454">
 <link rel="icon" type="image/png" href="images/favicon.png">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
@@ -26,13 +26,13 @@ a:focus-visible,button:focus-visible{outline:2px solid #545454;outline-offset:3p
 .wrap{width:100%;max-width:1280px;margin:0 auto;padding-left:clamp(16px,4vw,48px);padding-right:clamp(16px,4vw,48px)}
 .serif{font-family:'Cormorant Garamond',Georgia,serif}
 .script{font-family:'Great Vibes',cursive}
-.eyebrow{display:none;align-items:center;gap:12px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#545454}
+.eyebrow{display:none;align-items:center;gap:12px;font-size:14px;letter-spacing:.2em;text-transform:uppercase;color:#545454}
 .eyebrow::before{content:"";width:28px;height:1px;background:currentColor}
 .labels-line .eyebrow,.labels-numbered .eyebrow{display:inline-flex}
 .labels-numbered{counter-reset:sec}
 .labels-numbered .eyebrow{gap:12px;font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:21px;line-height:1;letter-spacing:0;text-transform:none}
-.labels-numbered .eyebrow::before{counter-increment:sec;content:counter(sec,decimal-leading-zero);width:auto;height:auto;background:none;font-family:'Jost',sans-serif;font-style:normal;font-size:11px;letter-spacing:.16em;opacity:.65}
-.pill{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:48px;padding:0 10px 0 24px;border-radius:999px;font-family:'Jost',sans-serif;font-size:13px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;transition:background .3s ease,color .3s ease,border-color .3s ease}
+.labels-numbered .eyebrow::before{counter-increment:sec;content:counter(sec,decimal-leading-zero);width:auto;height:auto;background:none;font-family:'Jost',sans-serif;font-style:normal;font-size:14px;letter-spacing:.16em;opacity:.65}
+.pill{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:48px;padding:0 10px 0 24px;border-radius:999px;font-family:'Jost',sans-serif;font-size:14px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;transition:background .3s ease,color .3s ease,border-color .3s ease}
 .pill .dot{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:50%;transition:transform .35s cubic-bezier(.2,.7,.2,1)}
 .pill:hover .dot{transform:translateX(3px) rotate(-45deg)}
 .pill-dark{background:#545454;color:#FFFFFF;border:1px solid #545454}
@@ -63,11 +63,18 @@ a:focus-visible,button:focus-visible{outline:2px solid #545454;outline-offset:3p
 .dotbtn.on span{background:#FFFFFF;width:44px}
 .arrow{width:52px;height:52px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:rgba(255,255,255,.1);color:#FFFFFF;border:1px solid rgba(255,255,255,.45);cursor:pointer;transition:background .3s ease,color .3s ease;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
 .arrow:hover{background:#FFFFFF;color:#2E2B28}
-.hnav{color:rgba(255,255,255,.88);font-size:13px;letter-spacing:.12em;text-transform:uppercase;padding:12px 0;position:relative}
+.hnav{color:rgba(255,255,255,.88);font-size:14px;letter-spacing:.09em;text-transform:uppercase;padding:12px 0;position:relative}
 .hnav:hover{color:#FFFFFF}
 .hnav::after{content:"";position:absolute;left:0;right:0;bottom:6px;height:1px;background:#FFFFFF;transform:scaleX(0);transform-origin:left;transition:transform .35s ease}
 .hnav:hover::after{transform:scaleX(1)}
-.nav-links{display:flex;gap:30px;align-items:center}
+.nav-links{display:flex;gap:24px;align-items:center}
+.call-flash{animation:callFlash 1.6s ease}
+@keyframes callFlash{0%,60%{background:#E9E3DA;box-shadow:0 0 0 10px #E9E3DA;border-radius:8px}100%{background:transparent;box-shadow:0 0 0 10px transparent}}
+/* Video underlay behind the "Let's create something beautiful together" band */
+.vband{position:relative;overflow:hidden;isolation:isolate}
+.vband-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.vband::before{content:"";position:absolute;inset:0;z-index:-1;background:rgba(72,72,72,.84)}
+@media (prefers-reduced-motion: reduce){.vband-video{display:none}}
 .menu-btn{display:none}
 .features{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
 .feature{padding:30px 28px;display:flex;gap:16px;align-items:flex-start}
@@ -98,14 +105,14 @@ a:focus-visible,button:focus-visible{outline:2px solid #545454;outline-offset:3p
 .person-pick:hover{border-color:#545454}
 .person-pick.on{background:#545454;border-color:#545454;color:#FFFFFF}
 .pp-name{font-family:'Cormorant Garamond',Georgia,serif;font-size:26px;line-height:1}
-.pp-role{font-size:13px;line-height:1.35;opacity:.85}
-.day-row{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 8px;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
-.day-pick{flex:none;width:74px;display:flex;flex-direction:column;align-items:center;gap:3px;padding:12px 4px 11px;border:1px solid #D6CFC5;background:#FFFFFF;border-radius:16px;cursor:pointer;font-family:'Jost',sans-serif;color:#2E2B28;scroll-snap-align:start;transition:background .25s ease,border-color .25s ease,color .25s ease}
+.pp-role{font-size:14px;line-height:1.35;opacity:.85}
+.day-row{display:grid;grid-template-columns:repeat(auto-fill,minmax(62px,1fr));gap:8px}
+.day-pick{min-width:0;display:flex;flex-direction:column;align-items:center;gap:3px;padding:12px 4px 11px;border:1px solid #D6CFC5;background:#FFFFFF;border-radius:16px;cursor:pointer;font-family:'Jost',sans-serif;color:#2E2B28;scroll-snap-align:start;transition:background .25s ease,border-color .25s ease,color .25s ease}
 .day-pick:hover{border-color:#545454}
 .day-pick.on{background:#545454;border-color:#545454;color:#FFFFFF}
-.day-pick .dw{font-size:11px;letter-spacing:.14em;text-transform:uppercase;opacity:.8}
+.day-pick .dw{font-size:14px;letter-spacing:.14em;text-transform:uppercase;opacity:.8}
 .day-pick .dn{font-family:'Cormorant Garamond',Georgia,serif;font-size:30px;line-height:1}
-.day-pick .dm{font-size:12px;opacity:.8}
+.day-pick .dm{font-size:14px;opacity:.8}
 .slot-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(88px,1fr));gap:8px}
 .slot{min-height:46px;border:1px solid #D6CFC5;background:#FFFFFF;border-radius:12px;cursor:pointer;font-family:'Jost',sans-serif;font-size:15px;color:#2E2B28;transition:background .25s ease,border-color .25s ease,color .25s ease}
 .slot:hover{border-color:#545454}
@@ -130,7 +137,10 @@ a:focus-visible,button:focus-visible{outline:2px solid #545454;outline-offset:3p
 .chip:hover{border-color:#545454}
 .chip.on{background:#545454;border-color:#545454;color:#FFFFFF}
 .field{display:flex;flex-direction:column;gap:8px}
-.field label{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#4A4642}
+.req{color:#8A2E2E}
+.opt{text-transform:none;letter-spacing:0;font-size:14px;color:#5E5852}
+.field textarea::placeholder{color:#8C857D;font-weight:300}
+.field label{font-size:14px;letter-spacing:.1em;text-transform:uppercase;color:#4A4642}
 .field input,.field select,.field textarea{font-family:'Jost',sans-serif;font-size:16px;color:#2E2B28;background:#FFFFFF;border:1px solid #D6CFC5;border-radius:14px;padding:13px 16px;min-height:50px;outline:none;transition:border-color .2s ease,box-shadow .2s ease}
 .field input:focus,.field select:focus,.field textarea:focus{border-color:#545454;box-shadow:0 0 0 3px rgba(84,84,84,.15)}
 .flink{color:#4A4642;font-size:15px}
@@ -139,9 +149,13 @@ a:focus-visible,button:focus-visible{outline:2px solid #545454;outline-offset:3p
 @supports (animation-timeline: view()){
 .motion-on .reveal{animation:rise linear both;animation-timeline:view();animation-range:entry 0% cover 20%}
 }
-@media (max-width: 1080px){
+.nav-cta{white-space:nowrap;flex:none}
+@media (max-width: 1480px){.nav-phone{display:none}}
+@media (max-width: 1180px){
 .nav-links,.nav-cta{display:none}
 .menu-btn{display:inline-flex}
+}
+@media (max-width: 1080px){
 .features{grid-template-columns:repeat(2,minmax(0,1fr))}
 .feature:nth-child(3){border-left:0}
 .feature:nth-child(n+3){border-top:1px solid #E7E1D9}
@@ -193,10 +207,10 @@ a:focus-visible,button:focus-visible{outline:2px solid #545454;outline-offset:3p
 <div class="slide-scrim"></div>
 <div class="wrap" style="position: relative; height: 100%; display: flex; align-items: center">
 <div class="slide-copy" style="max-width: 680px; color: #FFFFFF; display: flex; flex-direction: column; gap: 22px; padding-top: 60px">
-<span style="font-size: 12px; letter-spacing: .22em; text-transform: uppercase; color: rgba(255,255,255,.85)">Family-run · Chichester · 25+ years</span>
-<h1 class="serif" style="margin: 0; font-size: clamp(46px, 6.4vw, 92px); line-height: 1; font-weight: 400; letter-spacing: -0.01em">Welcome to <em style="font-style: italic">T J Interiors Ltd</em></h1>
-<p class="serif" style="margin: 0; font-size: clamp(20px, 2vw, 26px); font-style: italic; line-height: 1.35; color: rgba(255,255,255,.92); max-width: 560px">“Be faithful to your own taste, because nothing you really like is ever out of style.”</p>
-<div><a class="pill pill-light" href="#book">Book a showroom appointment<span class="dot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a></div>
+<span style="font-size: 14px; letter-spacing: .22em; text-transform: uppercase; color: rgba(255,255,255,.85)">Family-run · Chichester · 30+ years</span>
+<h1 class="serif" style="margin: 0; font-size: clamp(46px, 6.4vw, 92px); line-height: 1; font-weight: 400; letter-spacing: -0.01em">Window dressings and flooring, <em style="font-style: italic">made to measure.</em></h1>
+<p class="serif" style="margin: 0; font-size: clamp(20px, 2vw, 26px); font-style: italic; line-height: 1.35; color: rgba(255,255,255,.92); max-width: 560px">Be faithful to your own taste, because nothing you really like is ever out of style.</p>
+<div><a class="pill pill-light" href="#book">Book an appointment<span class="dot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a></div>
 </div>
 </div>
 </div>
@@ -206,10 +220,10 @@ a:focus-visible,button:focus-visible{outline:2px solid #545454;outline-offset:3p
 <div class="slide-scrim"></div>
 <div class="wrap" style="position: relative; height: 100%; display: flex; align-items: center">
 <div class="slide-copy" style="max-width: 680px; color: #FFFFFF; display: flex; flex-direction: column; gap: 22px; padding-top: 60px">
-<span style="font-size: 12px; letter-spacing: .22em; text-transform: uppercase; color: rgba(255,255,255,.85)">Curtains · Blinds · Flooring · Wallpaper</span>
-<h2 class="serif" style="margin: 0; font-size: clamp(44px, 6vw, 86px); line-height: 1; font-weight: 400">A great range of <em>products and services</em></h2>
-<p style="margin: 0; font-size: 18px; font-weight: 300; color: rgba(255,255,255,.92); max-width: 520px">Fine quality workmanship, with a bespoke personal touch.</p>
-<div><a class="pill pill-light" href="#services">Services<span class="dot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a></div>
+<span style="font-size: 14px; letter-spacing: .22em; text-transform: uppercase; color: rgba(255,255,255,.85)">Curtains · Blinds · Wallpaper · Accessories</span>
+<h2 class="serif" style="margin: 0; font-size: clamp(44px, 6vw, 86px); line-height: 1; font-weight: 400">Colour, pattern and texture, <em>chosen with you.</em></h2>
+<p style="margin: 0; font-size: 18px; font-weight: 300; color: rgba(255,255,255,.92); max-width: 520px">Handmade curtains and blinds, wallpaper and soft furnishings from Trudi and her team.</p>
+<div><a class="pill pill-light" href="#services">Explore our services<span class="dot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a></div>
 </div>
 </div>
 </div>
@@ -219,9 +233,9 @@ a:focus-visible,button:focus-visible{outline:2px solid #545454;outline-offset:3p
 <div class="slide-scrim"></div>
 <div class="wrap" style="position: relative; height: 100%; display: flex; align-items: center">
 <div class="slide-copy" style="max-width: 680px; color: #FFFFFF; display: flex; flex-direction: column; gap: 22px; padding-top: 60px">
-<span style="font-size: 12px; letter-spacing: .22em; text-transform: uppercase; color: rgba(255,255,255,.85)">Made to measure, fitted with care</span>
-<h2 class="serif" style="margin: 0; font-size: clamp(44px, 6vw, 86px); line-height: 1; font-weight: 400">Beautiful <em>craftsmanship</em></h2>
-<p style="margin: 0; font-size: 18px; font-weight: 300; color: rgba(255,255,255,.92); max-width: 520px">Let’s discuss your next project.</p>
+<span style="font-size: 14px; letter-spacing: .22em; text-transform: uppercase; color: rgba(255,255,255,.85)">Wood · Laminate · Vinyl · Carpet</span>
+<h2 class="serif" style="margin: 0; font-size: clamp(44px, 6vw, 86px); line-height: 1; font-weight: 400">Floors laid with <em>real attention to detail.</em></h2>
+<p style="margin: 0; font-size: 18px; font-weight: 300; color: rgba(255,255,255,.92); max-width: 520px">Measured, supplied and fitted by Tim and his team of experienced fitters.</p>
 <div><a class="pill pill-light" href="#about">About us<span class="dot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a></div>
 </div>
 </div>
@@ -232,10 +246,10 @@ a:focus-visible,button:focus-visible{outline:2px solid #545454;outline-offset:3p
 <div class="slide-scrim"></div>
 <div class="wrap" style="position: relative; height: 100%; display: flex; align-items: center">
 <div class="slide-copy" style="max-width: 680px; color: #FFFFFF; display: flex; flex-direction: column; gap: 22px; padding-top: 60px">
-<span style="font-size: 12px; letter-spacing: .22em; text-transform: uppercase; color: rgba(255,255,255,.85)">Shutters &amp; window dressings</span>
-<h2 class="serif" style="margin: 0; font-size: clamp(44px, 6vw, 86px); line-height: 1; font-weight: 400">Finest <em>luxury interiors</em></h2>
-<p style="margin: 0; font-size: 18px; font-weight: 300; color: rgba(255,255,255,.92); max-width: 520px">Let’s discuss your new project. Please do not hesitate to get in touch.</p>
-<div><a class="pill pill-light" href="#book">Get in touch<span class="dot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a></div>
+<span style="font-size: 14px; letter-spacing: .22em; text-transform: uppercase; color: rgba(255,255,255,.85)">Plantation shutters</span>
+<h2 class="serif" style="margin: 0; font-size: clamp(44px, 6vw, 86px); line-height: 1; font-weight: 400">Light and privacy, <em>beautifully controlled.</em></h2>
+<p style="margin: 0; font-size: 18px; font-weight: 300; color: rgba(255,255,255,.92); max-width: 520px">Hardwood shutters made for almost any shape or size of window.</p>
+<div><a class="pill pill-light" href="#book">Book an appointment<span class="dot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a></div>
 </div>
 </div>
 </div>
@@ -245,10 +259,10 @@ a:focus-visible,button:focus-visible{outline:2px solid #545454;outline-offset:3p
 <div class="slide-scrim"></div>
 <div class="wrap" style="position: relative; height: 100%; display: flex; align-items: center">
 <div class="slide-copy" style="max-width: 680px; color: #FFFFFF; display: flex; flex-direction: column; gap: 22px; padding-top: 60px">
-<span style="font-size: 12px; letter-spacing: .22em; text-transform: uppercase; color: rgba(255,255,255,.85)">Green Lane, Merston, Chichester</span>
-<h2 class="serif" style="margin: 0; font-size: clamp(44px, 6vw, 86px); line-height: 1; font-weight: 400">Our showroom is open <em>Monday to Saturday</em></h2>
-<p style="margin: 0; font-size: 18px; font-weight: 300; color: rgba(255,255,255,.92); max-width: 520px">A family-run business that has been established for more than 25 years.</p>
-<div><a class="pill pill-light" href="#visit">Visit our showroom today<span class="dot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a></div>
+<span style="font-size: 14px; letter-spacing: .22em; text-transform: uppercase; color: rgba(255,255,255,.85)">Green Lane, Merston, Chichester</span>
+<h2 class="serif" style="margin: 0; font-size: clamp(44px, 6vw, 86px); line-height: 1; font-weight: 400">See it and feel it <em>in our showroom.</em></h2>
+<p style="margin: 0; font-size: 18px; font-weight: 300; color: rgba(255,255,255,.92); max-width: 520px">Hundreds of fabrics, wallpapers and flooring samples. Open Monday to Saturday.</p>
+<div><a class="pill pill-light" href="#visit">Visit the showroom<span class="dot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a></div>
 </div>
 </div>
 </div>
@@ -267,7 +281,8 @@ a:focus-visible,button:focus-visible{outline:2px solid #545454;outline-offset:3p
 <a class="hnav" href="contact.html">Contact</a>
 </nav>
 <div style="display: flex; align-items: center; gap: 10px">
-<a class="pill pill-ghost nav-cta" href="tel:+441243967739">01243 96 77 39</a>
+<a class="pill pill-ghost nav-cta nav-phone" href="tel:+441243967739" style="padding: 0 16px; letter-spacing: .06em">01243 96 77 39</a>
+<a class="pill pill-light nav-cta" href="#book" style="padding: 0 22px">Book an appointment</a>
 <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" data-action="menu" style="align-items: center; justify-content: center; width: 48px; height: 48px; border-radius: 50%; border: 1px solid rgba(255,255,255,.6); background: rgba(255,255,255,.1); color: #FFFFFF; cursor: pointer">
 <span class="dcif" data-if="menuOpen" hidden><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></span>
 <span class="dcif" data-if="menuClosed"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 8h16M4 16h16"></path></svg></span>
@@ -317,7 +332,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #545454;outline-offset:3p
 <div class="features reveal" style="background: #FFFFFF; border-radius: 24px; box-shadow: 0 30px 70px -45px rgba(46,43,40,.45)">
 <div class="feature">
 <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 17l14-14 4 4L7 21H3z"></path><path d="M14 6l4 4M10 10l2 2M7 13l2 2"></path></svg></span>
-<div><div style="font-weight: 500; font-size: 15px">Made to measure</div><div style="font-size: 14px; font-weight: 300; color: #5E5852">Handmade to fit your windows and rooms exactly.</div></div>
+<div><div style="font-weight: 500; font-size: 15px">Made to measure</div><div style="font-size: 14px; font-weight: 300; color: #5E5852">Made and fitted to our own exact measurements.</div></div>
 </div>
 <div class="feature">
 <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"></path><path d="M8.5 12l2.5 2.5 4.5-5"></path></svg></span>
@@ -329,7 +344,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #545454;outline-offset:3p
 </div>
 <div class="feature">
 <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="9" cy="8" r="3"></circle><circle cx="17" cy="9" r="2.5"></circle><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M15 14.5c3 0 5.5 2 6 5.5"></path></svg></span>
-<div><div style="font-weight: 500; font-size: 15px">Family-run</div><div style="font-size: 14px; font-weight: 300; color: #5E5852">Trudi and Tim, with you from enquiry to fitting.</div></div>
+<div><div style="font-weight: 500; font-size: 15px">Family-run</div><div style="font-size: 14px; font-weight: 300; color: #5E5852">Tim and Trudi, with you from enquiry to fitting.</div></div>
 </div>
 </div>
 </div>
@@ -342,21 +357,16 @@ a:focus-visible,button:focus-visible{outline:2px solid #545454;outline-offset:3p
 <img src="images/showroom-carpets.jpg" alt="">
 <span class="vc-scrim"></span>
 <span class="vc-play" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l10.5-6.5z"></path></svg></span>
-<span class="vc-cap"><span style="font-size: 12px; letter-spacing: .18em; text-transform: uppercase; opacity: .85">Watch the film</span><span class="serif" style="font-size: clamp(26px, 2.4vw, 34px); line-height: 1.15">A short introduction to our products, services and showroom</span></span>
+<span class="vc-cap"><span style="font-size: 14px; letter-spacing: .18em; text-transform: uppercase; opacity: .85">Watch the film</span><span class="serif" style="font-size: clamp(26px, 2.4vw, 34px); line-height: 1.15">A short introduction to our products, services and showroom</span></span>
 </a>
 <div class="reveal" style="display: flex; flex-direction: column; gap: 26px">
 <h2 class="serif" style="margin: 0; font-size: clamp(40px, 4.8vw, 66px); line-height: 1.04; font-weight: 400">Interiors that <em style="color: #545454">reflect you,</em> made by a family that cares.</h2>
-<p style="margin: 0; font-size: 18px; font-weight: 300; color: #4A4642; max-width: 540px">For more than 25 years, Trudi and Tim have helped homes across West Sussex, Hampshire and Surrey come together, from handmade curtains and Roman blinds to shutters, flooring and wallpaper.</p>
+<p style="margin: 0; font-size: 18px; font-weight: 300; color: #4A4642; max-width: 540px">For more than 30 years, Tim and Trudi have helped homes in Chichester, Bognor Regis and across West Sussex come together, from handmade curtains and Roman blinds to shutters, flooring and wallpaper.</p>
 <p style="margin: 0; font-size: 18px; font-weight: 300; color: #4A4642; max-width: 540px">We pride ourselves on efficiency, professionalism and fine workmanship, always with a personal touch.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 12px; padding-top: 6px">
-<a class="pill pill-dark" href="#book">Book a consultation<span class="dot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a>
+<a class="pill pill-dark" href="#book">Book an appointment<span class="dot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a>
 </div>
 </div>
-</div>
-<div class="stats reveal" style="border-top: 1px solid #D6CFC5; border-bottom: 1px solid #D6CFC5; padding: 34px 0">
-<div class="stat"><div class="serif" style="font-size: clamp(48px, 5vw, 68px); line-height: 1; color: #545454">25+</div><div style="margin-top: 10px; font-size: 12px; letter-spacing: .18em; text-transform: uppercase; color: #5E5852">Years established</div></div>
-<div class="stat"><div class="serif" style="font-size: clamp(48px, 5vw, 68px); line-height: 1; color: #545454">10</div><div style="margin-top: 10px; font-size: 12px; letter-spacing: .18em; text-transform: uppercase; color: #5E5852">Product ranges</div></div>
-<div class="stat"><div class="serif" style="font-size: clamp(48px, 5vw, 68px); line-height: 1; color: #545454">6 days</div><div style="margin-top: 10px; font-size: 12px; letter-spacing: .18em; text-transform: uppercase; color: #5E5852">Showroom open a week</div></div>
 </div>
 </div>
 </section>
@@ -374,7 +384,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #545454;outline-offset:3p
 <a class="tile tall reveal" href="curtains.html" aria-label="Curtains and Roman blinds">
 <img src="images/patterned-curtains-wallpaper.jpg" alt="" style="position: absolute; inset: 0">
 <div class="tile-scrim"></div>
-<div class="tile-cap"><div><div style="font-size: 12px; letter-spacing: .18em; text-transform: uppercase; opacity: .85">Handmade</div><div class="serif" style="font-size: clamp(28px, 2.6vw, 36px); line-height: 1.1">Curtains &amp; Roman blinds</div></div><span class="tile-go"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></div>
+<div class="tile-cap"><div><div style="font-size: 14px; letter-spacing: .18em; text-transform: uppercase; opacity: .85">Handmade</div><div class="serif" style="font-size: clamp(28px, 2.6vw, 36px); line-height: 1.1">Curtains &amp; Roman blinds</div></div><span class="tile-go"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></div>
 </a>
 <a class="tile reveal" href="shutters.html" aria-label="Shutters and blinds" style="aspect-ratio: 4 / 3">
 <img src="images/bedroom-shutters.jpg" alt="" style="position: absolute; inset: 0">
@@ -412,7 +422,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #545454;outline-offset:3p
 <div class="photo reveal"><img src="images/showroom-carpets.jpg" alt="Carpet sample stands in the showroom"></div>
 <div class="photo b-tall reveal"><img src="images/wallpaper-books.jpg" alt="Wallpaper sample books open on a table"></div>
 <div class="reveal" style="background: #545454; color: #FFFFFF; border-radius: 22px; padding: 26px 26px; display: flex; flex-direction: column; justify-content: space-between; gap: 12px">
-<div style="font-size: 12px; letter-spacing: .18em; text-transform: uppercase; color: #E8E2D9">Open</div>
+<div style="font-size: 14px; letter-spacing: .18em; text-transform: uppercase; color: #E8E2D9">Open</div>
 <div class="serif" style="font-size: 30px; line-height: 1.1">Monday to Saturday</div>
 <div style="font-size: 14px; font-weight: 300; color: #F1EDE7">Mon to Fri, 9am to 4pm<br>Sat, 9:30am to 12:30pm</div>
 </div>
@@ -433,12 +443,12 @@ a:focus-visible,button:focus-visible{outline:2px solid #545454;outline-offset:3p
 <div style="display: flex; flex-direction: column; gap: 18px; max-width: 640px">
 <h2 class="serif" style="margin: 0; font-size: clamp(40px, 4.8vw, 66px); line-height: 1.04; font-weight: 400">Simple, personal, <em style="color: #545454">start to finish.</em></h2>
 </div>
-<p style="margin: 0; max-width: 360px; font-size: 17px; font-weight: 300; color: #4A4642">A 50% deposit confirms your order. The balance is due on the day of supply or fitting.</p>
+<p style="margin: 0; max-width: 360px; font-size: 17px; font-weight: 300; color: #4A4642">The same family team looks after you from your first appointment to fitting day.</p>
 </div>
 <div class="steps">
-<div class="step reveal"><span class="serif" style="font-size: 44px; line-height: 1; color: #545454; font-style: italic">01</span><h3 style="margin: 0; font-size: 18px; font-weight: 500">Visit or call</h3><p style="margin: 0; font-size: 15px; font-weight: 300; color: #4A4642">Pop into the showroom or call to talk through your ideas with Trudi or Tim.</p></div>
-<div class="step reveal"><span class="serif" style="font-size: 44px; line-height: 1; color: #545454; font-style: italic">02</span><h3 style="margin: 0; font-size: 18px; font-weight: 500">Measure &amp; advise</h3><p style="margin: 0; font-size: 15px; font-weight: 300; color: #4A4642">We measure accurately and help you choose what suits your room and light.</p></div>
-<div class="step reveal"><span class="serif" style="font-size: 44px; line-height: 1; color: #545454; font-style: italic">03</span><h3 style="margin: 0; font-size: 18px; font-weight: 500">Made for you</h3><p style="margin: 0; font-size: 15px; font-weight: 300; color: #4A4642">Your order is made to measure, with fine workmanship and attention to detail.</p></div>
+<div class="step reveal"><span class="serif" style="font-size: 44px; line-height: 1; color: #545454; font-style: italic">01</span><h3 style="margin: 0; font-size: 18px; font-weight: 500">Visit the showroom</h3><p style="margin: 0; font-size: 15px; font-weight: 300; color: #4A4642">Browse samples, talk through your ideas with Tim or Trudi and get a guide price.</p></div>
+<div class="step reveal"><span class="serif" style="font-size: 44px; line-height: 1; color: #545454; font-style: italic">02</span><h3 style="margin: 0; font-size: 18px; font-weight: 500">Measured at home</h3><p style="margin: 0; font-size: 15px; font-weight: 300; color: #4A4642">We visit to take exact measurements and send your itemised quotation.</p></div>
+<div class="step reveal"><span class="serif" style="font-size: 44px; line-height: 1; color: #545454; font-style: italic">03</span><h3 style="margin: 0; font-size: 18px; font-weight: 500">Made for you</h3><p style="margin: 0; font-size: 15px; font-weight: 300; color: #4A4642">A 50% deposit confirms your order, then everything is made to measure.</p></div>
 <div class="step reveal"><span class="serif" style="font-size: 44px; line-height: 1; color: #545454; font-style: italic">04</span><h3 style="margin: 0; font-size: 18px; font-weight: 500">Fitted with care</h3><p style="margin: 0; font-size: 15px; font-weight: 300; color: #4A4642">Our fully insured team fits everything, protecting your home as we go.</p></div>
 </div>
 </div>
@@ -452,17 +462,37 @@ a:focus-visible,button:focus-visible{outline:2px solid #545454;outline-offset:3p
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 20px">
 <figure class="review reveal">
+<div class="stars" role="img" aria-label="5 out of 5 stars" style="display: flex; gap: 3px; color: #545454"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"></path></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"></path></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"></path></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"></path></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"></path></svg></div>
 <blockquote class="serif" style="margin: 0; font-size: 22px; line-height: 1.42">“We can’t praise Trudi and Tim enough for the beautiful blinds, curtains and shutters they have fitted for us in our new home… nothing was too much trouble and it was a pleasure working with them.”</blockquote>
 <figcaption style="display: flex; align-items: center; gap: 14px"><span class="avatar" aria-hidden="true">ES</span><span style="display: flex; flex-direction: column; line-height: 1.3"><span style="font-weight: 500">Eleanor Smith</span><span style="font-size: 14px; color: #5E5852">Chichester</span></span></figcaption>
 </figure>
 <figure class="review reveal">
+<div class="stars" role="img" aria-label="5 out of 5 stars" style="display: flex; gap: 3px; color: #545454"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"></path></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"></path></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"></path></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"></path></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"></path></svg></div>
 <blockquote class="serif" style="margin: 0; font-size: 22px; line-height: 1.42">“From the initial enquiry to the fitting of the flooring, the process was straightforward and the work completed to a high standard. I am a repeat customer and have no hesitation in recommending TJ Interiors Ltd.”</blockquote>
 <figcaption style="display: flex; align-items: center; gap: 14px"><span class="avatar" aria-hidden="true">FS</span><span style="display: flex; flex-direction: column; line-height: 1.3"><span style="font-weight: 500">Fiona Shaw</span><span style="font-size: 14px; color: #5E5852">Bognor Regis</span></span></figcaption>
 </figure>
 <figure class="review reveal">
+<div class="stars" role="img" aria-label="5 out of 5 stars" style="display: flex; gap: 3px; color: #545454"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"></path></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"></path></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"></path></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"></path></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"></path></svg></div>
 <blockquote class="serif" style="margin: 0; font-size: 22px; line-height: 1.42">“So pleased with my gorgeous handmade Roman blinds. Can’t fault the service I received from Trudi. Would definitely recommend to friends.”</blockquote>
 <figcaption style="display: flex; align-items: center; gap: 14px"><span class="avatar" aria-hidden="true">KG</span><span style="display: flex; flex-direction: column; line-height: 1.3"><span style="font-weight: 500">Kim Gibbs</span><span style="font-size: 14px; color: #5E5852">Chichester</span></span></figcaption>
 </figure>
+</div>
+<div class="reveal" style="display: flex; justify-content: center"><a class="pill pill-line" href="https://www.checkatrade.com/trades/tjinteriors" target="_blank" rel="noopener" style="padding: 0 24px">Read our reviews on Checkatrade</a></div>
+</div>
+</section>
+
+<!-- ============ FOLLOW US ============ -->
+<section id="follow" style="padding-bottom: clamp(80px, 10vw, 130px)">
+<div class="wrap">
+<div class="reveal" style="background: #FFFFFF; border-radius: 28px; padding: clamp(32px, 5vw, 64px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 28px">
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 560px">
+<h2 class="serif" style="margin: 0; font-size: clamp(34px, 4vw, 52px); line-height: 1.05; font-weight: 400">Follow our <em style="color: #545454">latest projects.</em></h2>
+<p style="margin: 0; font-size: 17px; font-weight: 300; color: #4A4642">See recent fittings, new fabrics and flooring, and what’s arriving in the showroom.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a class="pill pill-dark" href="https://www.instagram.com/tjinteriors_limited/" target="_blank" rel="noopener" style="padding: 0 24px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"></circle></svg>Instagram</a>
+<a class="pill pill-line pill-plain" href="https://www.facebook.com/TJinteriorsofficial/" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.6-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.9v3h2.6V21z"></path></svg>Facebook</a>
+</div>
 </div>
 </div>
 </section>
@@ -470,11 +500,12 @@ a:focus-visible,button:focus-visible{outline:2px solid #545454;outline-offset:3p
 <!-- ============ BOOK ============ -->
 <section id="book" style="padding-bottom: 12px">
 <div style="padding: 0 12px">
-<div style="background: #545454; color: #FFFFFF; border-radius: 28px; padding-top: clamp(56px, 8vw, 110px); padding-bottom: clamp(56px, 8vw, 110px)">
+<div class="vband" style="background: #545454; color: #FFFFFF; border-radius: 28px; padding-top: clamp(56px, 8vw, 110px); padding-bottom: clamp(56px, 8vw, 110px)">
+<video class="vband-video" autoplay muted loop playsinline preload="metadata" aria-hidden="true" tabindex="-1"><source src="https://tjinteriors.org.uk/wp-content/uploads/2023/02/sewing-machine-tj-interiors.mp4" type="video/mp4"></video>
 <div class="wrap" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: clamp(40px, 6vw, 88px); align-items: start">
 <div class="reveal" style="display: flex; flex-direction: column; gap: 26px">
 <h2 class="serif" style="margin: 0; font-size: clamp(42px, 5vw, 70px); line-height: 1.02; font-weight: 400">Let’s create something <em>beautiful together.</em></h2>
-<p style="margin: 0; font-size: 18px; font-weight: 300; color: #F1EDE7; max-width: 460px">Tell us a little about your plans and we’ll arrange a time to see you in our showroom in Merston, Chichester. Prefer a chat? Just call.</p>
+<p style="margin: 0; font-size: 18px; font-weight: 300; color: #F1EDE7; max-width: 460px">Choose a time to visit our showroom in Merston, Chichester. Prefer a chat? Just call.</p>
 <div class="photo" style="aspect-ratio: 16 / 10; max-width: 520px"><img src="images/patterned-curtains-wallpaper.jpg" alt="Patterned curtains and matching wallpaper in a sitting room"></div>
 <div style="display: flex; flex-wrap: wrap; gap: 12px"><a class="pill pill-ghost" href="tel:+441243967739">Call 01243 96 77 39</a></div>
 </div>
@@ -483,38 +514,28 @@ a:focus-visible,button:focus-visible{outline:2px solid #545454;outline-offset:3p
 <div style="display: flex; flex-direction: column; gap: 16px; align-items: flex-start; padding: 24px 0">
 <span style="display: inline-flex; align-items: center; justify-content: center; width: 56px; height: 56px; border-radius: 50%; background: #545454; color: #FFFFFF"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg></span>
 <h3 class="serif" style="margin: 0; font-size: 36px; font-weight: 400">Thank you.</h3>
-<p style="margin: 0; font-size: 17px; font-weight: 300; color: #4A4642">We’ve received your request. Trudi or Tim will be in touch shortly to confirm your showroom appointment.</p>
+<p style="margin: 0; font-size: 17px; font-weight: 300; color: #4A4642">We’ve received your request. Tim or Trudi will be in touch shortly to confirm your appointment.</p>
 <p data-summary style="margin: 0; font-size: 16px; color: #2E2B28"></p>
 <button class="pill pill-line" type="button" data-action="reset" style="padding: 0 24px">Send another request</button>
 </div>
 </span>
 <span class="dcif" data-if="notSent">
 <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" data-form style="display: flex; flex-direction: column; gap: 20px">
-<div style="display: flex; flex-direction: column; gap: 6px"><h3 class="serif" style="margin: 0; font-size: 34px; font-weight: 400; line-height: 1.1">Book a showroom appointment</h3><p style="margin: 0; font-size: 14px; color: #5E5852">All appointments take place at our showroom. Choose a time that suits you and we’ll confirm your booking.</p></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><h3 class="serif" style="margin: 0; font-size: 34px; font-weight: 400; line-height: 1.1">Book an appointment</h3><p style="margin: 0; font-size: 14px; color: #5E5852">Tell us what you’re looking for and choose a time that suits you. Tim or Trudi will confirm your appointment, and may suggest a home visit if that suits your project better.</p></div>
 <fieldset style="border: 0; margin: 0; padding: 0">
-<legend style="padding: 0; margin-bottom: 12px; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: #4A4642">Who would you like to see?</legend>
+<legend style="padding: 0; margin-bottom: 12px; font-size: 14px; letter-spacing: .1em; text-transform: uppercase; color: #4A4642">Who would you like to see? <span class="req" aria-hidden="true">*</span></legend>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr)); gap: 10px">
-<button type="button" class="person-pick" aria-pressed="false" data-person="Trudi"><span class="pp-name">Trudi</span><span class="pp-role">Curtains, blinds &amp; wallpaper</span></button>
 <button type="button" class="person-pick" aria-pressed="false" data-person="Tim"><span class="pp-name">Tim</span><span class="pp-role">Shutters &amp; all flooring</span></button>
+<button type="button" class="person-pick" aria-pressed="false" data-person="Trudi"><span class="pp-name">Trudi</span><span class="pp-role">Curtains, blinds &amp; wallpaper</span></button>
 </div>
-</fieldset>
-<fieldset style="border: 0; margin: 0; padding: 0">
-<legend style="padding: 0; margin-bottom: 12px; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: #4A4642">What would you like to discuss?</legend>
-<span class="dcif" data-if="noPerson"><p style="margin: 0; font-size: 14px; color: #5E5852">Choose Trudi or Tim above to see their specialities.</p></span>
-<span class="dcif" data-if="hasPerson" hidden>
-<div style="display: flex; flex-wrap: wrap; gap: 10px">
-<span class="dcif" data-chips="Trudi" hidden><button type="button" class="chip" aria-pressed="false" data-toggle="Curtains">Curtains</button><button type="button" class="chip" aria-pressed="false" data-toggle="Blinds">Blinds</button><button type="button" class="chip" aria-pressed="false" data-toggle="Wallpaper">Wallpaper</button></span>
-<span class="dcif" data-chips="Tim" hidden><button type="button" class="chip" aria-pressed="false" data-toggle="Shutters">Shutters</button><button type="button" class="chip" aria-pressed="false" data-toggle="Carpets">Carpets</button><button type="button" class="chip" aria-pressed="false" data-toggle="Rugs">Rugs</button><button type="button" class="chip" aria-pressed="false" data-toggle="Engineered wood">Engineered wood</button><button type="button" class="chip" aria-pressed="false" data-toggle="Laminate">Laminate</button><button type="button" class="chip" aria-pressed="false" data-toggle="Luxury vinyl tiles">Luxury vinyl tiles</button><button type="button" class="chip" aria-pressed="false" data-toggle="Sheet vinyl">Sheet vinyl</button></span>
-</div>
-</span>
 </fieldset>
 <fieldset style="border: 0; margin: 0; padding: 0; min-width: 0">
-<legend style="padding: 0; margin-bottom: 12px; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: #4A4642">Choose a day</legend>
+<legend style="padding: 0; margin-bottom: 12px; font-size: 14px; letter-spacing: .1em; text-transform: uppercase; color: #4A4642">Choose a day <span class="req" aria-hidden="true">*</span></legend>
 <div class="day-row" data-days role="group" aria-label="Available days">
 </div>
 </fieldset>
 <fieldset style="border: 0; margin: 0; padding: 0">
-<legend style="padding: 0; margin-bottom: 12px; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: #4A4642">Choose a time</legend>
+<legend style="padding: 0; margin-bottom: 12px; font-size: 14px; letter-spacing: .1em; text-transform: uppercase; color: #4A4642">Choose a time <span class="req" aria-hidden="true">*</span></legend>
 <span class="dcif" data-if="noDay"><p style="margin: 0; font-size: 14px; color: #5E5852">Choose a day to see appointment times.</p></span>
 <span class="dcif" data-if="hasDay" hidden>
 <div class="slot-grid" data-slots role="group" aria-label="Available times">
@@ -522,13 +543,13 @@ a:focus-visible,button:focus-visible{outline:2px solid #545454;outline-offset:3p
 </span>
 </fieldset>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 16px">
-<div class="field"><label for="f-name">Name</label><input id="f-name" name="name" type="text" autocomplete="name" required="required"></div>
-<div class="field"><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel"></div>
+<div class="field"><label for="f-name">Name <span class="req" aria-hidden="true">*</span></label><input id="f-name" name="name" type="text" autocomplete="name" required="required"></div>
+<div class="field"><label for="f-phone">Phone <span class="opt">(optional)</span></label><input id="f-phone" name="phone" type="tel" autocomplete="tel"></div>
 </div>
-<div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required="required"></div>
-<div class="field"><label for="f-msg">Tell us about your project</label><textarea id="f-msg" name="message" rows="4" style="resize: vertical"></textarea></div>
-<button class="pill pill-dark" type="submit" style="width: 100%; justify-content: space-between">Request showroom appointment<span class="dot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></button>
-<p style="margin: 0; font-size: 13px; color: #5E5852">We’ll only use your details to reply to your enquiry. See our <a href="#privacy" style="text-decoration: underline">privacy policy</a>.</p>
+<div class="field"><label for="f-email">Email <span class="req" aria-hidden="true">*</span></label><input id="f-email" name="email" type="email" autocomplete="email" required="required"></div>
+<div class="field"><label for="f-msg">What are you looking for? <span class="req" aria-hidden="true">*</span></label><textarea id="f-msg" name="message" rows="4" required="required" placeholder="For example: curtains for a bay window, or new flooring for a hallway and lounge." style="resize: vertical"></textarea></div>
+<button class="pill pill-dark" type="submit" style="width: 100%; justify-content: space-between">Request appointment<span class="dot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></button>
+<p style="margin: 0; font-size: 14px; color: #5E5852">Fields marked * are required. We’ll only use your details to reply to your enquiry. See our <a href="#privacy" style="text-decoration: underline">privacy policy</a>.</p>
 </form>
 </span>
 </div>
@@ -543,29 +564,29 @@ a:focus-visible,button:focus-visible{outline:2px solid #545454;outline-offset:3p
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 40px">
 <div style="display: flex; flex-direction: column; gap: 14px">
 <span class="brand" style="display: inline-flex; flex-direction: column; align-items: flex-start; gap: 14px"><img src="images/logo-monogram-grey.png" alt="" style="height: 72px; width: auto"><img src="images/logo-wordmark-grey.png" alt="TJ Interiors Ltd" style="height: 19px; width: auto; max-width: 100%"></span>
-<p style="margin: 0; font-size: 15px; font-weight: 300; color: #4A4642; max-width: 280px">Bespoke curtains, blinds, shutters, flooring and wallpaper for Sussex, Hampshire and Surrey homes for more than 25 years.</p>
+<p style="margin: 0; font-size: 15px; font-weight: 300; color: #4A4642; max-width: 280px">Bespoke curtains, blinds, shutters, flooring and wallpaper for homes in Chichester, Bognor Regis and across West Sussex for more than 30 years.</p>
 </div>
 <div style="display: flex; flex-direction: column; gap: 10px">
-<div style="font-size: 12px; letter-spacing: .18em; text-transform: uppercase; color: #2E2B28; margin-bottom: 4px">Services</div>
-<a class="flink" href="curtains.html">Curtains</a><a class="flink" href="blinds.html">Blinds</a><a class="flink" href="shutters.html">Shutters</a><a class="flink" href="carpets.html">Carpets</a><a class="flink" href="engineered-wood.html">Engineered wood</a><a class="flink" href="laminate.html">Laminate</a><a class="flink" href="luxury-vinyl-tiles.html">Luxury vinyl tiles</a><a class="flink" href="sheet-vinyl.html">Sheet vinyl</a><a class="flink" href="accessories.html">Accessories &amp; wallpaper</a>
+<div style="font-size: 14px; letter-spacing: .18em; text-transform: uppercase; color: #2E2B28; margin-bottom: 4px">Services</div>
+<a class="flink" href="curtains.html">Curtains</a><a class="flink" href="blinds.html">Blinds</a><a class="flink" href="shutters.html">Shutters</a><a class="flink" href="carpets.html">Carpets</a><a class="flink" href="engineered-wood.html">Engineered wood</a><a class="flink" href="laminate.html">Laminate</a><a class="flink" href="luxury-vinyl-tiles.html">Luxury vinyl tiles</a><a class="flink" href="sheet-vinyl.html">Sheet vinyl</a><a class="flink" href="accessories.html">Wallpaper &amp; accessories</a>
 </div>
 <div style="display: flex; flex-direction: column; gap: 10px">
-<div style="font-size: 12px; letter-spacing: .18em; text-transform: uppercase; color: #2E2B28; margin-bottom: 4px">Company</div>
+<div style="font-size: 14px; letter-spacing: .18em; text-transform: uppercase; color: #2E2B28; margin-bottom: 4px">Company</div>
 <a class="flink" href="about.html">About us</a><a class="flink" href="services.html">How we work</a><a class="flink" href="showroom.html">Showroom</a><a class="flink" href="gallery.html">Gallery</a><a class="flink" href="contact.html">Contact</a>
 </div>
-<div style="display: flex; flex-direction: column; gap: 10px">
-<div style="font-size: 12px; letter-spacing: .18em; text-transform: uppercase; color: #2E2B28; margin-bottom: 4px">Get in touch</div>
+<div id="call" style="display: flex; flex-direction: column; gap: 10px; scroll-margin-top: 120px">
+<div style="font-size: 14px; letter-spacing: .18em; text-transform: uppercase; color: #2E2B28; margin-bottom: 4px">Get in touch</div>
 <a class="flink" href="tel:+441243967739">01243 96 77 39</a>
 <a class="flink" href="mailto:tjinteriors@hotmail.co.uk" style="word-break: break-all">tjinteriors@hotmail.co.uk</a>
 <span style="font-size: 15px; font-weight: 300; color: #4A4642">Green Lane, Merston, Chichester PO20 1EH</span>
 <div style="display: flex; flex-wrap: wrap; gap: 16px; padding-top: 6px">
-<a href="https://www.facebook.com" style="color: #2E2B28; text-decoration: underline; text-underline-offset: 3px; font-size: 15px">Facebook</a>
-<a href="https://www.instagram.com" style="color: #2E2B28; text-decoration: underline; text-underline-offset: 3px; font-size: 15px">Instagram</a>
-<a href="https://www.checkatrade.com" style="color: #2E2B28; text-decoration: underline; text-underline-offset: 3px; font-size: 15px">Checkatrade</a>
+<a href="https://www.facebook.com/TJinteriorsofficial/" target="_blank" rel="noopener" style="color: #2E2B28; text-decoration: underline; text-underline-offset: 3px; font-size: 15px">Facebook</a>
+<a href="https://www.instagram.com/tjinteriors_limited/" target="_blank" rel="noopener" style="color: #2E2B28; text-decoration: underline; text-underline-offset: 3px; font-size: 15px">Instagram</a>
+<a href="https://www.checkatrade.com/trades/tjinteriors" target="_blank" rel="noopener" style="color: #2E2B28; text-decoration: underline; text-underline-offset: 3px; font-size: 15px">Checkatrade</a>
 </div>
 </div>
 </div>
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; padding-top: 24px; border-top: 1px solid #D6CFC5; font-size: 13px; color: #5E5852">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; padding-top: 24px; border-top: 1px solid #D6CFC5; font-size: 14px; color: #5E5852">
 <span>© 2026 TJ Interiors Ltd · UK company no. 12964356</span>
 <div style="display: flex; gap: 20px"><a href="#privacy" style="color: #5E5852">Privacy policy</a><a href="#terms" style="color: #5E5852">Terms &amp; conditions</a></div>
 </div>
