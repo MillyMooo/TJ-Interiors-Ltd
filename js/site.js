@@ -210,6 +210,29 @@
     });
   });
 
+
+  /* ---------- "Give us a call" buttons ----------
+     On a phone the link dials the showroom. On a computer or tablet, where
+     dialling usually does nothing, it scrolls to the phone number in the
+     footer and highlights it instead. */
+  var isPhone = function () {
+    var coarse = window.matchMedia && window.matchMedia('(pointer: coarse)').matches;
+    return coarse && Math.min(window.screen.width, window.screen.height) < 600;
+  };
+  $$('a.js-call').forEach(function (link) {
+    link.addEventListener('click', function (e) {
+      if (isPhone()) { return; }
+      var target = document.getElementById('call');
+      if (!target) { return; }
+      e.preventDefault();
+      var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      target.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'center' });
+      var num = target.querySelector('a[href^="tel:"]') || target;
+      num.classList.remove('call-flash'); void num.offsetWidth; num.classList.add('call-flash');
+      setTimeout(function () { num.focus({ preventScroll: true }); }, reduce ? 0 : 500);
+    });
+  });
+
   /* ---------- Gallery filter ---------- */
   var filters = $$('[data-filter]');
   filters.forEach(function (btn) {
@@ -232,7 +255,7 @@
   $$('form[data-form]').forEach(function (form) {
     var wrap = form.closest('.dcif');
     var box = wrap ? wrap.parentElement : form.parentElement;
-    var thanks = box.querySelector('[data-if="sent"]');
+    var thanks = box.querySelector('[data-if="sent"], [data-if="sSent"]');
     var submitBtn = form.querySelector('[type="submit"]');
 
     var done = function () { show(wrap, false); show(thanks, true); };
@@ -247,7 +270,7 @@
           err.className = 'person-error';
           err.setAttribute('role', 'alert');
           err.style.cssText = 'margin:8px 0 0;font-size:14px;color:#8A2E2E';
-          err.textContent = 'Please choose Trudi or Tim so we know who to book you in with.';
+          err.textContent = 'Please choose Tim or Trudi so we know who to book you in with.';
           var first = form.querySelector('[data-person]');
           first.parentElement.insertAdjacentElement('afterend', err);
         }
@@ -274,10 +297,10 @@
       if (appt && appt.day) {
         data.append('appointment_day', dayLabel(appt.day));
         data.append('appointment_time', appt.slot);
-        summaryText = 'Your requested appointment: ' + (who ? who.getAttribute('data-person') : 'Trudi or Tim') + ', ' + dayLabel(appt.day) + ' at ' + appt.slot + '.';
+        summaryText = 'Your requested appointment: ' + (who ? who.getAttribute('data-person') : 'Tim or Trudi') + ', ' + dayLabel(appt.day) + ' at ' + appt.slot + '.';
       }
       $$('[data-summary]', box).forEach(function (el) { el.textContent = summaryText; });
-      data.append('appointment_type', 'Showroom appointment');
+      if (form.querySelector('[data-person]')) { data.append('appointment_type', 'Appointment request'); }
       var picked = $$('[data-toggle].on', form).map(function (c) { return c.getAttribute('data-toggle'); });
       if (picked.length) { data.append('interested_in', picked.join(', ')); }
       var loc = form.querySelector('[data-loc].on');
